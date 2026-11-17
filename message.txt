@@ -1,4 +1,8 @@
 ouehoulcjhndwjnwivrdjnolnhr
 welcome to the world of version control
 uewfhouwebfhiuwfh
+<<<<<<< HEAD
 gevgbirgvkur
+=======
+ugiebgciuwbelrvierv
+>>>>>>> feature-branch2
